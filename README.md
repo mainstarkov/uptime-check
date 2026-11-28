@@ -1,5 +1,7 @@
 # Uptime Check
 
+**[Попробовать демо](https://mainstarkov.github.io/portfolio/play/?project=uptime-check)**
+
 Проверяет HTTP-доступность нескольких сайтов и выводит время ответа для каждого адреса.
 
 [Открыть демо](https://mainstarkov.github.io/uptime-check/)
